@@ -24,7 +24,7 @@ const TaskCard = ({ task }: TaskCardProps) => {
                     <View style={styles.timeRow}>
                         <Ionicons name="time-outline" size={14} color={Colors.primary} />
                         <Text style={styles.time}>{task.time}</Text>
-                    </View >
+                    </View>
                     <Text style={[styles.status, { color: STATUS_COLOR[task.status] }]}>
                         {task.status}
                     </Text>
